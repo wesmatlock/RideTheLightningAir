@@ -1,0 +1,626 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0455B58C5402874052519F05 /* LockScreenWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01846AD397FBAFE417C818C3 /* LockScreenWidgetView.swift */; };
+		154E897C0F0E21E618A81901 /* Flight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28D400F831D0F70DE3255A85 /* Flight.swift */; };
+		2846929C91000EC224BA611E /* MediumWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81E1B5ACE0553D403FAC90E /* MediumWidgetView.swift */; };
+		331B0463381C3F22E1641674 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5C1172CF0E728F8299E5E535 /* WidgetKit.framework */; };
+		59C1DC9D49695A09B62DD710 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8D035CED8033C7C6ACF855CF /* Assets.xcassets */; };
+		5E4345C51700C19AF0AAC693 /* FlightStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C7CA7C7DD429E1DFC11043D /* FlightStoreTests.swift */; };
+		5F13B23F94502BFCF572E2FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C1FD35B8900382AC695D97E /* Assets.xcassets */; };
+		650C85600DF9E9A0C38B42EC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB865CEFB61DF53176AB4B3 /* ContentView.swift */; };
+		73D6747C12CDF0D86A4E443F /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5FE78AAE4964C6C120AEDDE0 /* SwiftUI.framework */; };
+		7643CC2421DD36CAB7F00BE1 /* CheckInIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69ECB4A7BD6DA8BF8CE0B51E /* CheckInIntent.swift */; };
+		90D62B841579CCEEAFA86044 /* ConfirmGateIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 978190689485C2EE87E39875 /* ConfirmGateIntent.swift */; };
+		99EE4664E3E73294F6884C0D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5C1172CF0E728F8299E5E535 /* WidgetKit.framework */; };
+		9EB56E66FD83A5ED90522C9F /* FlightStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DC4EE8C45D9DEA7AA7EAC3 /* FlightStore.swift */; };
+		ADDF8880FCA6DE7BD518EB7F /* FlightEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069A7E5FFF23022A38E8B460 /* FlightEntry.swift */; };
+		AF713C8760B466012086CF67 /* RideTheLightningAirTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5EC9E370750B2EB4C5DFBEB /* RideTheLightningAirTests.swift */; };
+		B338948A39F8FCA4D9617544 /* RideTheLightningAirApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A458E0FDFDCF8E929D4FC6 /* RideTheLightningAirApp.swift */; };
+		BA0921FD79D0DA72A019BF52 /* Flight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28D400F831D0F70DE3255A85 /* Flight.swift */; };
+		C47D3D6BD1F395579764E010 /* Provider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91C907230178FA46C46C0A74 /* Provider.swift */; };
+		CB5E61654074E56F928D8751 /* RideTheLightningAirWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 716BEC3009ACAF9B2B8E7262 /* RideTheLightningAirWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D4C9D65FD16662C67A04FF3D /* WidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E80B22ABE853C54A047C46B0 /* WidgetBundle.swift */; };
+		F0750FEFFBE5932371B2E21E /* FlightStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DC4EE8C45D9DEA7AA7EAC3 /* FlightStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8813FD00686F1441959BB961 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 18CCAEC02FCEE873C6CD54D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 445FB4452BE80EA5979827D9;
+			remoteInfo = RideTheLightningAirWidget;
+		};
+		DB9F866A149CC6BC1B7565D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 18CCAEC02FCEE873C6CD54D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A483571585ED9724583CD74;
+			remoteInfo = RideTheLightningAir;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5E6A7342DD02BD0DA82CFEF2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CB5E61654074E56F928D8751 /* RideTheLightningAirWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01846AD397FBAFE417C818C3 /* LockScreenWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockScreenWidgetView.swift; sourceTree = "<group>"; };
+		069A7E5FFF23022A38E8B460 /* FlightEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightEntry.swift; sourceTree = "<group>"; };
+		0C1FD35B8900382AC695D97E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1C7CA7C7DD429E1DFC11043D /* FlightStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightStoreTests.swift; sourceTree = "<group>"; };
+		28D400F831D0F70DE3255A85 /* Flight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flight.swift; sourceTree = "<group>"; };
+		3FE62DF025F30E93421F96E1 /* RideTheLightningAirTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RideTheLightningAirTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		418538D4FEADBE2CC3116E93 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5C1172CF0E728F8299E5E535 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		5FE78AAE4964C6C120AEDDE0 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		69ECB4A7BD6DA8BF8CE0B51E /* CheckInIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInIntent.swift; sourceTree = "<group>"; };
+		716BEC3009ACAF9B2B8E7262 /* RideTheLightningAirWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RideTheLightningAirWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D035CED8033C7C6ACF855CF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		91C907230178FA46C46C0A74 /* Provider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provider.swift; sourceTree = "<group>"; };
+		978190689485C2EE87E39875 /* ConfirmGateIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmGateIntent.swift; sourceTree = "<group>"; };
+		A81E1B5ACE0553D403FAC90E /* MediumWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediumWidgetView.swift; sourceTree = "<group>"; };
+		ACB865CEFB61DF53176AB4B3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C1DC4EE8C45D9DEA7AA7EAC3 /* FlightStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightStore.swift; sourceTree = "<group>"; };
+		C4A458E0FDFDCF8E929D4FC6 /* RideTheLightningAirApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideTheLightningAirApp.swift; sourceTree = "<group>"; };
+		E80B22ABE853C54A047C46B0 /* WidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetBundle.swift; sourceTree = "<group>"; };
+		F4ECAD401A69A63DD2EC8C51 /* RideTheLightningAir.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RideTheLightningAir.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5EC9E370750B2EB4C5DFBEB /* RideTheLightningAirTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideTheLightningAirTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D55460AD84B7D11D350C974 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				331B0463381C3F22E1641674 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		360B034F416290AAE06E95F6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99EE4664E3E73294F6884C0D /* WidgetKit.framework in Frameworks */,
+				73D6747C12CDF0D86A4E443F /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		16FB21DD8B15D1894FEDBE39 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4ECAD401A69A63DD2EC8C51 /* RideTheLightningAir.app */,
+				3FE62DF025F30E93421F96E1 /* RideTheLightningAirTests.xctest */,
+				716BEC3009ACAF9B2B8E7262 /* RideTheLightningAirWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		33B3A9655D4C743FC497B2BE /* RideTheLightningAirWidget */ = {
+			isa = PBXGroup;
+			children = (
+				8D035CED8033C7C6ACF855CF /* Assets.xcassets */,
+				69ECB4A7BD6DA8BF8CE0B51E /* CheckInIntent.swift */,
+				978190689485C2EE87E39875 /* ConfirmGateIntent.swift */,
+				069A7E5FFF23022A38E8B460 /* FlightEntry.swift */,
+				418538D4FEADBE2CC3116E93 /* Info.plist */,
+				01846AD397FBAFE417C818C3 /* LockScreenWidgetView.swift */,
+				A81E1B5ACE0553D403FAC90E /* MediumWidgetView.swift */,
+				91C907230178FA46C46C0A74 /* Provider.swift */,
+				E80B22ABE853C54A047C46B0 /* WidgetBundle.swift */,
+			);
+			path = RideTheLightningAirWidget;
+			sourceTree = "<group>";
+		};
+		5A42167B9D4699EF5056CECE = {
+			isa = PBXGroup;
+			children = (
+				5BA5114A4F5B5449617E132A /* RideTheLightningAir */,
+				FFE4592690EB88C8C9500E55 /* RideTheLightningAirTests */,
+				33B3A9655D4C743FC497B2BE /* RideTheLightningAirWidget */,
+				B2DE4800211544A7525F1FFD /* Shared */,
+				A1F360C734834628D47B7288 /* Frameworks */,
+				16FB21DD8B15D1894FEDBE39 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5BA5114A4F5B5449617E132A /* RideTheLightningAir */ = {
+			isa = PBXGroup;
+			children = (
+				0C1FD35B8900382AC695D97E /* Assets.xcassets */,
+				ACB865CEFB61DF53176AB4B3 /* ContentView.swift */,
+				C4A458E0FDFDCF8E929D4FC6 /* RideTheLightningAirApp.swift */,
+			);
+			path = RideTheLightningAir;
+			sourceTree = "<group>";
+		};
+		A1F360C734834628D47B7288 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5FE78AAE4964C6C120AEDDE0 /* SwiftUI.framework */,
+				5C1172CF0E728F8299E5E535 /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B2DE4800211544A7525F1FFD /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				28D400F831D0F70DE3255A85 /* Flight.swift */,
+				C1DC4EE8C45D9DEA7AA7EAC3 /* FlightStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FFE4592690EB88C8C9500E55 /* RideTheLightningAirTests */ = {
+			isa = PBXGroup;
+			children = (
+				1C7CA7C7DD429E1DFC11043D /* FlightStoreTests.swift */,
+				F5EC9E370750B2EB4C5DFBEB /* RideTheLightningAirTests.swift */,
+			);
+			path = RideTheLightningAirTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A483571585ED9724583CD74 /* RideTheLightningAir */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C4E91E190B5EDF954AAB551 /* Build configuration list for PBXNativeTarget "RideTheLightningAir" */;
+			buildPhases = (
+				71942EC6FC022BF92E5F1272 /* Sources */,
+				4C937A9CA6A8B6CF510AE342 /* Resources */,
+				1D55460AD84B7D11D350C974 /* Frameworks */,
+				5E6A7342DD02BD0DA82CFEF2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				037D9A7EC563043DEC6F82B7 /* PBXTargetDependency */,
+			);
+			name = RideTheLightningAir;
+			packageProductDependencies = (
+			);
+			productName = RideTheLightningAir;
+			productReference = F4ECAD401A69A63DD2EC8C51 /* RideTheLightningAir.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2D1B2216474F29256E2A7A0D /* RideTheLightningAirTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8BCDE2CC9BAFE3955206269E /* Build configuration list for PBXNativeTarget "RideTheLightningAirTests" */;
+			buildPhases = (
+				8A16FD5B0AB07BEA447C1424 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4BAD5FF9CE49E95BD93A8B9 /* PBXTargetDependency */,
+			);
+			name = RideTheLightningAirTests;
+			packageProductDependencies = (
+			);
+			productName = RideTheLightningAirTests;
+			productReference = 3FE62DF025F30E93421F96E1 /* RideTheLightningAirTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		445FB4452BE80EA5979827D9 /* RideTheLightningAirWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E93869995B9DC195770E821C /* Build configuration list for PBXNativeTarget "RideTheLightningAirWidget" */;
+			buildPhases = (
+				C5AF58D6629CBB10BA79B73D /* Sources */,
+				61CA15FAAC0A9B4E86C86735 /* Resources */,
+				360B034F416290AAE06E95F6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RideTheLightningAirWidget;
+			packageProductDependencies = (
+			);
+			productName = RideTheLightningAirWidget;
+			productReference = 716BEC3009ACAF9B2B8E7262 /* RideTheLightningAirWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		18CCAEC02FCEE873C6CD54D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 0F24F1D7B968D8D558255B46 /* Build configuration list for PBXProject "RideTheLightningAir" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5A42167B9D4699EF5056CECE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 16FB21DD8B15D1894FEDBE39 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A483571585ED9724583CD74 /* RideTheLightningAir */,
+				2D1B2216474F29256E2A7A0D /* RideTheLightningAirTests */,
+				445FB4452BE80EA5979827D9 /* RideTheLightningAirWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C937A9CA6A8B6CF510AE342 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F13B23F94502BFCF572E2FD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61CA15FAAC0A9B4E86C86735 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59C1DC9D49695A09B62DD710 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		71942EC6FC022BF92E5F1272 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				650C85600DF9E9A0C38B42EC /* ContentView.swift in Sources */,
+				154E897C0F0E21E618A81901 /* Flight.swift in Sources */,
+				F0750FEFFBE5932371B2E21E /* FlightStore.swift in Sources */,
+				B338948A39F8FCA4D9617544 /* RideTheLightningAirApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A16FD5B0AB07BEA447C1424 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E4345C51700C19AF0AAC693 /* FlightStoreTests.swift in Sources */,
+				AF713C8760B466012086CF67 /* RideTheLightningAirTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5AF58D6629CBB10BA79B73D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7643CC2421DD36CAB7F00BE1 /* CheckInIntent.swift in Sources */,
+				90D62B841579CCEEAFA86044 /* ConfirmGateIntent.swift in Sources */,
+				BA0921FD79D0DA72A019BF52 /* Flight.swift in Sources */,
+				ADDF8880FCA6DE7BD518EB7F /* FlightEntry.swift in Sources */,
+				9EB56E66FD83A5ED90522C9F /* FlightStore.swift in Sources */,
+				0455B58C5402874052519F05 /* LockScreenWidgetView.swift in Sources */,
+				2846929C91000EC224BA611E /* MediumWidgetView.swift in Sources */,
+				C47D3D6BD1F395579764E010 /* Provider.swift in Sources */,
+				D4C9D65FD16662C67A04FF3D /* WidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		037D9A7EC563043DEC6F82B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 445FB4452BE80EA5979827D9 /* RideTheLightningAirWidget */;
+			targetProxy = 8813FD00686F1441959BB961 /* PBXContainerItemProxy */;
+		};
+		C4BAD5FF9CE49E95BD93A8B9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A483571585ED9724583CD74 /* RideTheLightningAir */;
+			targetProxy = DB9F866A149CC6BC1B7565D9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08B66BC4D04179860DEC8086 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RideTheLightningAir/RideTheLightningAir.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.RideTheLightningAir;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1B9D7DBC039895520E446C1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.RideTheLightningAirTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RideTheLightningAir.app/RideTheLightningAir";
+			};
+			name = Release;
+		};
+		3BF605D3E324A62F35A3425C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		674004AE7331AB0AF16FB1DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.RideTheLightningAirTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RideTheLightningAir.app/RideTheLightningAir";
+			};
+			name = Debug;
+		};
+		6BA19091EE19BD27148D6DC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = RideTheLightningAirWidgetExtension.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RideTheLightningAirWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.RideTheLightningAir.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9CDC2753040C276A6C4F48B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RideTheLightningAir/RideTheLightningAir.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.RideTheLightningAir;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CEC78AF2721339740995C259 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = RideTheLightningAirWidgetExtension.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RideTheLightningAirWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = net.insoc.RideTheLightningAir.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F63211A1A2BBDA1A01AC2DB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F24F1D7B968D8D558255B46 /* Build configuration list for PBXProject "RideTheLightningAir" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F63211A1A2BBDA1A01AC2DB6 /* Debug */,
+				3BF605D3E324A62F35A3425C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1C4E91E190B5EDF954AAB551 /* Build configuration list for PBXNativeTarget "RideTheLightningAir" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08B66BC4D04179860DEC8086 /* Debug */,
+				9CDC2753040C276A6C4F48B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8BCDE2CC9BAFE3955206269E /* Build configuration list for PBXNativeTarget "RideTheLightningAirTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				674004AE7331AB0AF16FB1DC /* Debug */,
+				1B9D7DBC039895520E446C1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E93869995B9DC195770E821C /* Build configuration list for PBXNativeTarget "RideTheLightningAirWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEC78AF2721339740995C259 /* Debug */,
+				6BA19091EE19BD27148D6DC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 18CCAEC02FCEE873C6CD54D9 /* Project object */;
+}
