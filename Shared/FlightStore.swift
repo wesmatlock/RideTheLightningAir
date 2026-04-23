@@ -5,7 +5,7 @@ final class FlightStore {
     static let shared = FlightStore()
     private init() {}
 
-    private let defaults = UserDefaults(suiteName: "group.net.insoc.rtlair")!
+    private let defaults = UserDefaults(suiteName: "group.net.insoc.rtlair") ?? .standard
     private let statusKey = "flightStatus"
 
     var status: FlightStatus {

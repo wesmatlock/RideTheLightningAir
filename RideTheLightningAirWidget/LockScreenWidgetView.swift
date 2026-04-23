@@ -5,20 +5,9 @@ struct LockScreenWidgetView: View {
     let entry: FlightEntry
 
     var body: some View {
-        HStack(spacing: 3) {
-            Text("⚡️")
-            Text(entry.flight.flightNumber)
-                .bold()
-            Text("·").foregroundStyle(.secondary)
-            Text("\(entry.flight.origin)→\(entry.flight.destination)")
-            Text("·").foregroundStyle(.secondary)
-            Text("Gate \(entry.flight.gate)")
-            Text("·").foregroundStyle(.secondary)
-            Text(entry.status.displayLabel)
-                .foregroundStyle(.secondary)
-        }
-        .font(.caption2)
-        .minimumScaleFactor(0.6)
-        .lineLimit(1)
+        Text("⚡️ \(entry.flight.flightNumber) · \(entry.flight.origin)→\(entry.flight.destination) · Gate \(entry.flight.gate) · \(entry.status.displayLabel)")
+            .font(.caption2)
+            .minimumScaleFactor(0.6)
+            .lineLimit(1)
     }
 }

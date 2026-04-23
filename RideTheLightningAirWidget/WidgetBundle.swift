@@ -6,6 +6,7 @@ struct RideTheLightningAirWidgetBundle: WidgetBundle {
     var body: some Widget {
         MediumWidget()
         LockScreenWidget()
+        RTLAirLiveActivity()
     }
 }
 
